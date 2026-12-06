@@ -1,0 +1,20 @@
+{
+  "name": "buildpg",
+  "package": "buildpg",
+  "version": "1.0.0",
+  "title": "مكتبة buildpg — مكتبة buildpg للغة APL للغة APL",
+  "description": "مكتبة buildpg للغة APL. كلمات عربية للغة APL تلف حزمة buildpg.",
+  "entry": "buildpg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "buildpg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "buildpg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-buildpg"
+}
